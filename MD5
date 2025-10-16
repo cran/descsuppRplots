@@ -1,0 +1,15 @@
+6dff677d15aea538140e87302cfaf6df *DESCRIPTION
+69b9894ab35c2b6b17542f8efb05878a *NAMESPACE
+8fb6e55f6db3f6d0064383cd0883c18f *R/descsuppRplots-package.R
+2f4a7cf2a708a23f8253c3c9506b7ed2 *R/plotDescTbl.R
+73410bd6b5e49248164f8d9f7be3ba9e *R/plotFunctions.R
+64499745af50af61b8c23d58c44f1f13 *R/suggestPlot.R
+e78706270479e9316efbe9e5659722cb *man/descsuppRplots-package.Rd
+176a22bde122554ec233be9688ebb27e *man/get_plotfun_defaults.Rd
+3dec0a6275737a0d87de0ca0fa5a243d *man/plotDescTbl.Rd
+eb05e604fac72554d84c610ddb27298d *man/set_plotfun_defaults.Rd
+fbecff135427f10fc44ad14bffcb411c *man/suggestPlot.Rd
+d95ca25629a98782eceeb8dbba36cae6 *man/w.emptyplot.Rd
+c0170ed8b0a13235bfc1b95ac0d9a403 *man/w.ggbarstats.Rd
+9dabddf4e726e64dd65944dd8f29bdb9 *man/w.ggbetweenstats.Rd
+8da3cb50c92e043d690fa7521f6c9d47 *man/w.ggscatterstats.Rd
